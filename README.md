@@ -65,6 +65,13 @@ python Contractor.py --port 5004 --manager 127.0.0.1:5001
 locust -f locust/locustfile.py --host http://127.0.0.1:5001
 ```
 
+Or start everything in the background with one script (logs in `ContractNetPro/logs/`):
+
+```sh
+./ContractNetPro/start_services.sh CNET   # or RAND, FIFO, RR
+./ContractNetPro/kill_services.sh         # stop manager and contractors
+```
+
 Run the same Locust scenario once per strategy and compare response times and
 failures in the Locust report.
 
